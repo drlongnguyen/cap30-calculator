@@ -1,4 +1,4 @@
 # cap30-calculator
-30-day mortality risk calculator for adults hospitalized with pneumonia (Model D: Extended × XGBoost, MICE m = 10 + OOF Platt calibration). Research use only.
+30-day mortality risk calculator for adults hospitalized with pneumonia (Model D: Extended × XGBoost, MICE m = 10 + OOF Platt calibration). Research use and decision support only.
 
-Version 3.0 (model v7): 31 predictors available at admission; altered mental status (GCS < 15) entered as yes/no; CRP removed. Temporal validation AUC 0.827.
+Version 3.2: same model and predictions as v3.0/v3.1 (31 predictors available at admission; internal validation AUC 0.827, MIMIC-IV external validation AUC 0.852). New risk levels: <4% low (may be considered for early discharge review), 4–<15% moderate, 15–<30% high, ≥30% very high, with observed 30-day mortality per level in both cohorts, a clinical-stability check on current values for patients below 4%, a 30-day survival curve, two-way SHAP contributions, copy and print, and English / Traditional Chinese text (Chinese translation v0.1, under review). All calculations run in the browser; nothing entered is stored or sent.
